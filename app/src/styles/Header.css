@@ -1,0 +1,33 @@
+.lc-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0 28px;
+}
+
+.lc-header__brand {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.lc-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(120deg, #6fffe9, #f9c74f);
+  color: #0b1021;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  padding: 10px 14px;
+  border-radius: 12px;
+  width: fit-content;
+  font-size: 1.05rem;
+  box-shadow: 0 10px 40px rgba(111, 255, 233, 0.2);
+}
+
+.lc-tagline {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
